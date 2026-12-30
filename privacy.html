@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — GolfSpot AI</title>
+  <style>
+    :root {
+      --bg: #F3F5F7;
+      --surface: #FFFFFF;
+      --border: rgba(0, 0, 0, 0.09);
+      --text: #141A1F;
+      --muted: #52606B;
+      --accent: #1E8A55;
+      --accent-soft: rgba(30, 138, 85, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0D1012;
+        --surface: #151A1D;
+        --border: rgba(255, 255, 255, 0.09);
+        --text: #F4F5F2;
+        --muted: #9BA5AD;
+        --accent: #2FB373;
+        --accent-soft: rgba(47, 179, 115, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 44px 24px 56px;
+    }
+    .back {
+      display: inline-block;
+      margin-bottom: 18px;
+      font-size: 14px;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      margin: 0 0 6px;
+      letter-spacing: -0.025em;
+    }
+    .date {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    .summary-box {
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 28px;
+      font-size: 15px;
+      color: var(--text);
+    }
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 28px 0 8px;
+      letter-spacing: -0.01em;
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 15px;
+    }
+    strong { color: var(--text); }
+    code {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1px 6px;
+      font-size: 13px;
+      color: var(--text);
+    }
+    a { color: var(--accent); }
+    footer {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 20px 24px 48px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+    footer a:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="./index.html">&larr; GolfSpot AI Support</a>
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective Date: December 30, 2026</p>
+
+    <div class="summary-box">
+      <strong>Privacy Summary:</strong> GolfSpot AI performs <strong>100% on-device offline Core ML video analysis</strong>. Your golf swing videos, body pose data, and optional microphone audio are <strong>never uploaded to any cloud server</strong>. No account sign-in is required, and optional anonymous crash/usage diagnostics can be turned off and wiped anytime in Settings.
+    </div>
+
+    <p>GolfSpot AI ("the App") is built for private, offline golf practice on iPhone and iPad. This Privacy Policy explains clearly how media, device permissions, optional anonymous diagnostics, and App Store purchases are handled.</p>
+
+    <h2>1. 100% On-Device Offline Video &amp; Audio Processing</h2>
+    <p>All neural network inference (body pose estimation, clubhead tracking, P1–P8 phase spotting, strike verification, club classification, and biomechanical scoring) executes strictly offline on your Apple device using Apple Core ML and Apple Vision:</p>
+    <ul>
+      <li><strong>Zero Cloud Uploads:</strong> Your swing videos, live camera preview frames, exported sequences, and optional ball-impact audio are never transmitted to our servers or any third-party cloud service.</li>
+      <li><strong>Zero AI Model Training on User Media:</strong> We never collect, store, view, publish, or use your swing videos or audio to train machine-learning models.</li>
+      <li><strong>No Account Required:</strong> GolfSpot AI works immediately with no login, email registration, or user profile.</li>
+    </ul>
+
+    <h2>2. Device Permissions</h2>
+    <ul>
+      <li><strong>Camera:</strong> Used solely to record your golf swings (at 60/120 FPS on 1&times; wide or 60 FPS on 0.5&times; ultra-wide) and run on-device hands-free swing detection during tripod capture.</li>
+      <li><strong>Microphone (Optional):</strong> Used strictly on-device during recording to capture ball-impact sound for distinguishing real strikes from practice swings and assisting automatic club detection. Declining microphone access never blocks recording; the app seamlessly runs in video-only mode.</li>
+      <li><strong>Photo Library &amp; Files:</strong> Used only to import the specific videos you select (including clips you choose from Photos, Files, or iCloud Drive) and to save exported swing sequences, panoramas, or slow-motion videos when you explicitly tap Save or Share.</li>
+    </ul>
+
+    <h2>3. Optional Anonymous Diagnostics, Analytics &amp; Apple AdServices</h2>
+    <p>To measure app reliability, Core ML performance, and feature health without identifying you, GolfSpot AI includes optional anonymous telemetry that you can disable anytime in <strong>Settings &rarr; Privacy &amp; About &rarr; Anonymous Usage Analytics</strong>:</p>
+    <ul>
+      <li><strong>PostHog US Cloud (<code>us.i.posthog.com</code>):</strong> Receives only non-personal aggregated events tied to a randomly generated local anonymous identifier (<code>anon_&lt;uuid&gt;</code>, <strong>Data Not Linked to You</strong>), such as analysis duration, peak memory bucket, generalized error codes, high-level feature usage, and device/OS family.</li>
+      <li><strong>Crash &amp; Performance Summaries (Apple MetricKit):</strong> On physical devices, GolfSpot AI subscribes to Apple's native <code>MetricKit</code> (<code>MXMetricManager</code>) to forward aggregated, zero-PII daily counts of hangs, crashes, foreground memory exits, and launch timing histograms to help fix stability bugs.</li>
+      <li><strong>First-Party Install Attribution (Apple AdServices):</strong> On first launch, GolfSpot AI may use Apple's privacy-preserving first-party <code>AdServices</code> framework (<code>AAAttribution</code>) to measure whether an install came from an Apple Search Ads campaign (anonymous campaign/ad-group/keyword ID). This does <strong>not</strong> use IDFA and does <strong>not</strong> require App Tracking Transparency (ATT) or track you across third-party apps or websites.</li>
+      <li><strong>Strict Zero-PII &amp; Instant Opt-Out Wipe:</strong> We never collect names, emails, Apple IDs, IDFA advertising identifiers, IP-linked user profiles, file names, file paths, video content, or GPS location. Turning off <strong>Anonymous Usage Analytics</strong> in Settings immediately halts all collection and permanently clears any locally queued events and cached attribution metadata.</li>
+    </ul>
+
+    <h2>4. No Advertising or Cross-App Tracking</h2>
+    <p>GolfSpot AI contains zero third-party advertisements, integrates no ad networks or tracking SDKs, does not access IDFA, and never sells or shares data with third parties for advertising or cross-app tracking.</p>
+
+    <h2>5. In-App Purchases &amp; Local Entitlement Storage</h2>
+    <p>GolfSpot AI Pro subscriptions (Annual, Monthly) and the Lifetime unlock are processed exclusively by Apple via StoreKit 2. We never receive or store your payment card details, billing address, or Apple Account credentials. To track your 2 complimentary full-Pro evaluation swings locally without requiring an account, GolfSpot AI stores an anonymous local record count in your device's iOS Keychain.</p>
+
+    <h2>6. Local Storage &amp; Data Deletion</h2>
+    <p>All recorded swings, thumbnails, coaching reports, and preferences reside solely inside GolfSpot AI's private local storage on your device. You can delete individual swings, clear temporary cache in <strong>Settings</strong>, or uninstall the App at any time to remove all local videos and data.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>GolfSpot AI does not knowingly collect personal information from children under 13 (or the applicable minimum age in your jurisdiction).</p>
+
+    <h2>8. Changes &amp; Contact</h2>
+    <p>We may update this Privacy Policy as the App evolves; any updates will appear on this page with a revised effective date. For privacy questions, email <a href="mailto:aceilhamjanhhh@gmail.com">aceilhamjanhhh@gmail.com</a> or visit our <a href="./index.html">Support Page</a>.</p>
+  </main>
+
+  <footer>
+    <a href="./index.html">Support</a> &nbsp;&middot;&nbsp;
+    <a href="./privacy.html">Privacy Policy</a> &nbsp;&middot;&nbsp;
+    <a href="./terms.html">Terms of Use</a> &nbsp;&middot;&nbsp;
+    <span>&copy; 2026 GolfSpot AI</span>
+  </footer>
+</body>
+</html>

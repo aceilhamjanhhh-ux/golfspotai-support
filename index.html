@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GolfSpot AI — On-Device Golf Swing Analysis Support</title>
+  <style>
+    :root {
+      --bg: #F3F5F7;
+      --surface: #FFFFFF;
+      --border: rgba(0, 0, 0, 0.09);
+      --text: #141A1F;
+      --muted: #52606B;
+      --accent: #1E8A55;
+      --accent-soft: rgba(30, 138, 85, 0.11);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0D1012;
+        --surface: #151A1D;
+        --border: rgba(255, 255, 255, 0.09);
+        --text: #F4F5F2;
+        --muted: #9BA5AD;
+        --accent: #2FB373;
+        --accent-soft: rgba(47, 179, 115, 0.16);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 24px 24px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      vertical-align: middle;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px 56px;
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      margin: 14px 0 10px;
+      letter-spacing: -0.025em;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 16px;
+      margin: 0 0 28px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+    }
+    .pill.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    .card h2 {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 0 0 8px;
+      letter-spacing: -0.01em;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .card a {
+      color: var(--accent);
+    }
+    footer {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 20px 24px 48px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+    footer a:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./index.html">GolfSpot AI <span class="badge">iPhone &amp; iPad</span></a>
+    <h1>Support &amp; FAQ</h1>
+    <p class="lead">100% on-device offline AI golf swing biomechanics, hands-free multi-ball tripod capture, 8-position (P1–P8) phase breakdown, 3:1 tempo analysis, and side-by-side comparison.</p>
+    <div class="actions">
+      <a class="pill primary" href="mailto:aceilhamjanhhh@gmail.com">Email Support</a>
+      <a class="pill" href="https://github.com/aceilhamjanhhh-ux/golfspotai-support/issues">GitHub Issues</a>
+      <a class="pill" href="./privacy.html">Privacy Policy</a>
+      <a class="pill" href="./terms.html">Terms of Use</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Are my golf swing videos ever uploaded to a server?</h2>
+      <p>No. GolfSpot AI runs 100% on-device using offline Apple Core ML and Apple Vision models. Your camera feed, recorded swing videos, optional microphone ball-impact audio, and imported Photos or Files clips stay strictly on your iPhone or iPad and are never uploaded to any cloud server.</p>
+    </section>
+
+    <section class="card">
+      <h2>How should I film my swing for the best accuracy?</h2>
+      <p>Place your iPhone or iPad on a tripod at waist-to-chest height directly Down-the-Line (behind the target line) or Face-On, keeping your full body and club apex visible in the frame. In tight driving-range bays, switch to the <strong>0.5&times;</strong> ultra-wide lens (60 FPS); use <strong>1&times;</strong> wide (60/120 FPS) for maximum detail and high-speed downswing timing. In Auto mode, GolfSpot AI detects your address posture and records each swing hands-free.</p>
+    </section>
+
+    <section class="card">
+      <h2>Why does GolfSpot AI optionally ask for Microphone access?</h2>
+      <p>When enabled, on-device impact audio helps GolfSpot AI distinguish real ball strikes from practice swings and improve automatic club detection (Driver, Wood/Hybrid, Iron/Wedge). Microphone access is completely optional—declining it allows normal video-only recording and analysis, and audio never leaves your device.</p>
+    </section>
+
+    <section class="card">
+      <h2>How do Free access, GolfSpot AI Pro, and Lifetime work?</h2>
+      <p>GolfSpot AI includes 2 built-in demo swings, full Pro diagnostics unlocked on your first 2 personal swings, and unlimited core swing analysis afterward. <strong>GolfSpot AI Pro</strong> (Annual with 7-day free trial for eligible new subscribers, Monthly, or one-time Lifetime unlock) unlocks unlimited deep biomechanical coaching, 10-swing trends, pro rhythm charts, side-by-side swing comparison, 120 FPS tripod recording, full history beyond 30 days, and clean exports. Manage or cancel subscriptions anytime in <strong>iOS Settings &rarr; Apple Account &rarr; Subscriptions</strong>, or tap <strong>Restore Purchases</strong> in Settings.</p>
+    </section>
+
+    <section class="card">
+      <h2>Can I turn off anonymous analytics?</h2>
+      <p>Yes. GolfSpot AI includes optional, zero-PII anonymous usage and crash diagnostics (via PostHog US Cloud and Apple MetricKit) with zero IDFA and zero cross-app tracking. You can disable it anytime in <strong>Settings &rarr; Privacy &amp; About &rarr; Anonymous Usage Analytics</strong>, which immediately stops collection and clears any locally queued events.</p>
+    </section>
+
+    <section class="card">
+      <h2>Need help or want to report a bug?</h2>
+      <p>Email us at <a href="mailto:aceilhamjanhhh@gmail.com">aceilhamjanhhh@gmail.com</a> or open a ticket on <a href="https://github.com/aceilhamjanhhh-ux/golfspotai-support/issues">GitHub Issues</a>. Please include your iPhone/iPad model, iOS/iPadOS version, and GolfSpot AI app version so we can assist you quickly.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a href="./index.html">Support</a> &nbsp;&middot;&nbsp;
+    <a href="./privacy.html">Privacy Policy</a> &nbsp;&middot;&nbsp;
+    <a href="./terms.html">Terms of Use</a> &nbsp;&middot;&nbsp;
+    <span>&copy; 2026 GolfSpot AI</span>
+  </footer>
+</body>
+</html>
